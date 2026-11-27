@@ -1,11 +1,13 @@
 ---
-title: "ASwicegood.github.io"
+title: "Amber Swicegood"
+image: images/beaver-trapping.jpg
+about:
+  template: solana
+  image-width: 17em
 ---
 
-This is a Quarto website.
+I am a quantitative wildlife ecologist who integrates large datasets and diverse data types to understand the needs of wildlife populations in a changing world. As our impact on the natural world grows, so should our view of ecological relationships. My research broadly focuses on wildlife-habitat relationships, animal space use, population dynamics modeling, and spatial scaling. I also work with other professionals to design field data collection and analysis approaches that address pressing questions or problems in ecology and wildlife conservation. 
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
 
-```{r}
-1 + 1
-```
+
+

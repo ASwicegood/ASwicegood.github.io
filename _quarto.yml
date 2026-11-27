@@ -5,17 +5,21 @@ project:
   - CNAME
 
 website:
-  title: "ASwicegood.github.io"
+  title: "Amber Swicegood"
   navbar:
     left:
       - href: index.qmd
         text: Home
       - about.qmd
+      - experience.qmd
+      - publications.qmd
+      - workwithme.qmd
+      - contact.qmd
 
 format:
   html:
     theme:
-      - cosmo
+      - flatly
       - brand
     css: styles.css
     toc: true

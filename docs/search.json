@@ -2,15 +2,22 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "ASwicegood.github.io",
+    "title": "Amber Swicegood",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2"
+    "text": "I am a quantitative wildlife ecologist who integrates large datasets and diverse data types to understand the needs of wildlife populations in a changing world. As our impact on the natural world grows, so should our view of ecological relationships. My research broadly focuses on wildlife-habitat relationships, animal space use, population dynamics modeling, and spatial scaling. I also work with other professionals to design field data collection and analysis approaches that address pressing questions or problems in ecology and wildlife conservation."
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "I’m always happy to talk about research, collaborations, or field data questions.\n\n  Email \n  Google Scholar \n  LinkedIn"
   },
   {
     "objectID": "about.html",
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
+    "text": "About me"
   }
 ]

@@ -1,0 +1,28 @@
+---
+title: "Contact"
+about:
+  template: solana
+---
+
+I'm always happy to talk about research, collaborations, or field data questions.
+
+::: {.contact-cards}
+
+<a class="contact-card" href="mailto:amberswic@gmail.com">
+  <i class="bi bi-envelope"></i>
+  <span class="contact-label">Email</span>
+</a>
+
+<a class="contact-card" href="https://scholar.google.com/citations?user=1C1BsZYAAAAJ&hl=en" target="_blank" rel="noopener">
+  <i class="bi bi-mortarboard"></i>
+  <span class="contact-label">Google Scholar</span>
+</a>
+
+<a class="contact-card" href="https://www.linkedin.com/in/amber-swicegood-a57273252/" target="_blank" rel="noopener">
+  <i class="bi bi-linkedin"></i>
+  <span class="contact-label">LinkedIn</span>
+</a>
+
+:::
+
+
