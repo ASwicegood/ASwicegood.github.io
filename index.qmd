@@ -1,12 +1,51 @@
 ---
-title: "Amber Swicegood"
-image: images/beaver-trapping.jpg
+title: "Quantified Wild"
+lightbox: true 
 about:
   template: solana
-  image-width: 17em
 ---
 
-I am a quantitative wildlife ecologist who integrates large datasets and diverse data types to understand the needs of wildlife populations in a changing world. As our impact on the natural world grows, so should our view of ecological relationships. My research broadly focuses on wildlife-habitat relationships, animal space use, population dynamics modeling, and spatial scaling. I also work with other professionals to design field data collection and analysis approaches that address pressing questions or problems in ecology and wildlife conservation. 
+::: {.tagline}
+Data-driven answers for wildlife research and management
+:::
+
+:::: {.columns}
+
+::: {.column width="50%"}
+I am a quantitative wildlife ecologist who integrates large datasets and diverse data types to understand the needs of wildlife populations in a changing world. As our impact on the natural world grows, so should our view of ecological relationships and processes. My research broadly focuses on wildlife-habitat relationships, animal space use, population dynamics modeling, and spatial scaling. I also work with other professionals to design field data collection and analysis approaches that address pressing questions or problems in ecology and wildlife conservation.
+
+Field data is often messy and challenging to work with. Our ability to collect and store large amounts of data has increased exponentially in recent years, and advances in computing power allow us to effectively utilize complex statistical models. People often come to me because they don't know how to design a study to answer a particular question, or they have a dataset and aren't sure what they can do with it. I enjoy turning such messy data into answers about wildlife populations and conservation problems. You can find [examples of my work](workwithme.qmd) on my Work With Me page.
+
+:::
+
+::: {.column width="2%"}
+:::
+
+::: {.column width="48%"}
+::: {.photo-grid}
+![](images/butterfly.jpg){fig-alt="butterfly"}
+
+![](images/ptarmigan.jpg){fig-alt="ptarmigan"}
+
+![](images/chickadee.jpg){fig-alt="chickadee"}
+
+![](images/cute-foxes.jpg){fig-alt="swift fox"}
+
+![](images/pronghorn.jpg){fig-alt="pronghorn"}
+
+![](images/sharptail.jpg){fig-alt="sharptail"}
+
+![](images/puffin.jpg){fig-alt="puffin"}
+
+![](images/frog.jpg){fig-alt="frog"}
+:::
+:::
+
+::::
+
+
+
+
 
 
 

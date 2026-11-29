@@ -4,3 +4,94 @@ about:
   template: solana
 ---
 
+### Education
+
+**Montana State University**\
+M.S. Animal and Range Sciences\
+Wildlife Habitat Ecology Lab Bozeman, Montana 2022\
+*Thesis: Fatal attraction for an imperiled songbird: is cropland in the northern Great Plains an ecological trap for breeding thick-billed longspur?*
+
+**Oregon State University**\
+B.S. Natural Resources: Wildlife Ecology\
+Corvallis, Oregon 2018\
+Honors: Summa cum laude
+
+### Work Experience
+
+**Confederated Salish & Kootenai Tribes of the Flathead Nation**\
+Polson, Montana\
+Wildlife Biologist II\
+Jan 2024 - Jan 2026\
+
+ - Wrote Biological Assessments for T&E species on the Reservation
+ - Managed ESA consultations and encouraged effective communication between Tribal and Federal agency personnel
+ - Communicated conservation concerns and mitigation measures among agency/interdepartmental partners
+ - Designed survey methodology and conducted analyses for sensitive/listed species
+ - Wildlife inventory/monitoring, report writing
+ - Designed survey protocols for yellow-billed cuckoos on the Reservation
+ - Analyze grizzly bear habitat use and movement ecology using existing collar data
+ - Bumble bee surveys and monitoring to document listed or sensitive species
+ - Led creation of a Tribal-wide Programmatic Biological Assessment for all recurring and small-scale projects/actions requiring ESA consultation
+ 
+**University of Wisconsin-Madison**\
+Madison, Wisconsin\
+Research Assistant\
+Sep 2022 - June 2023
+
+ - Worked to assess the demographic viability of American martens across the Great Lakes region using existing long-term genetic dataset
+ - Dependent young survival analysis using nest success data type
+ - Survival modeling (Kaplan-Meier survival curves)
+ - Vital rate sensitivity analysis
+ - Worked toward developing a Bayesian integrated population model for a recovering metapopulation
+
+**HWA Wildlife Consulting, LLC**\
+Laramie, Wyoming\
+Wildlife Biologist\
+Mar 2018 - Nov 2019
+
+ - Conducted wildlife monitoring and assessment consulting work, with a focus on sensitive species monitoring
+    - Sensitive plant species
+    - Bird surveys
+    - Raptor surveys
+    - Sage-grouse and sharptail grouse monitoring
+    - Swift fox surveys
+    - Amphibian monitoring
+    - Butterfly surveys
+ - Participated in research study design, field methodologies, data collection for research projects 
+    - Pygmy rabbit response to energy development (occupancy study)
+    - Greater sage-grouse demographic response to wind farm development (adult, chick, nest survival, fecundity)
+ - Wrote reports and summaries for research and monitoring work
+
+### Field Research Experience
+
+**Field Technician/Wildlife Researcher/Field Biologist**\
+Various locations across North America\
+Summer 2009 - Fall 2017
+
+I have worked for various universities, state and federal agencies, and nonprofit organizations across North America. During this time, I gained progressively greater levels of experience conducting field research, designing studies, logistical planning, and developing research projects. From tundra to sub-tropics, oceans to grasslands, I obtained on-the-ground experience with an extensive variety of species and the unique ecosystems they each inhabit. This breadth has provided me with a strong foundation in North American wildlife ecology, skills that transfer across systems and management goals, and a knack for seeing connections between different ecosystems and species.
+
+Select experiences include:
+
+ - Understanding sea duck abundance, nest survival, and brood survival in response to predator control programs in Barrow, Alaska (abundance monitoring, nest and brood survival, design arctic fox camera trap abundance surveys)
+ - Wolf and beaver project in Voyageurs National Park, Minnesota (wolf trapping and movement monitoring, diet analysis, beaver trapping, marten hair snare setting; long-term study of wolf-beaver interactions)
+  - Behavioral response of humpback whales to vessel noise in Glacier Bay, Alaska (behavioral surveys, acoustic monitoring)
+  - Effects of grazing practices on greater sage-grouse habitat use and demography in central Montana (adult survival, brood survival, nest survival, resource selection, population trends)
+  - Lesser prairie-chicken habitat use and demography in response to grassland management and human infrastructure in Kansas (nest survival, adult survival, resource selection, abundance and survival as a response to landscape change)
+ - Southwestern willow flycatcher long-term study to understand habitat use and effects of invasive saltcedar and brood parasitism on populations (abundance, nest monitoring, habitat surveys)
+ - Investigating the influence of long-term timber management practices on songbird populations and communities in West Virginia (habitat associations, abundances, and nest survival)
+
+
+::: {.banner-strip}
+![](images/elk-snow.jpg){fig-alt="yellowstone elk"}
+:::
+
+
+
+
+
+
+
+
+
+
+

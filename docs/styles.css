@@ -1,5 +1,6 @@
 /* css styles */
 
+/* contact cards */
 .contact-cards {
   display: grid;
   grid-template-columns: 1fr;
@@ -43,5 +44,48 @@
   opacity: 0.75;
 }
 
+/* tagline */
+.tagline {
+  font-size: 1.25rem;
+  font-style: italic;
+  color: #2f5d3a;   /* match your accent color */
+  margin-bottom: 1.5rem;
+}
+
+/* photo grid */
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.35rem;
+}
+
+.photo-grid p,
+.photo-grid figure {
+  margin: 0;
+}
+
+.photo-grid img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 6px;
+}
 
 
+/* banner strip */ 
+.banner-strip {
+  margin: 3rem 0 0 0;
+}
+
+.banner-strip p,
+.banner-strip figure {
+  margin: 0;
+}
+
+.banner-strip img {
+  width: 100%;
+  height: 180px;             /* how skinny the strip is */
+  object-fit: cover;         /* crops to fill the strip */
+  object-position: center 50%;   /* which slice of the photo shows */
+  display: block;
+}

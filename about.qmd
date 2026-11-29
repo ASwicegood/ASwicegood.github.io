@@ -1,9 +1,55 @@
 ---
 title: "About"
+image: images/beaver-trapping.jpg
 about:
   template: solana
+  image-width: 15em
 ---
 
-About me
+### A little about me:
+
+I grew up in North Carolina and was obsessed with animals from the start. It began with things I could capture easily: insects and herps, mostly. I learned to identify butterfly species at a very young age, then moved on to birds. Not only did I *need* to know what birds I was seeing in the backyard, I also needed to know them by sound. It still drives me crazy to travel somewhere new and hear a bird I can't identify. I started 'tagging along' on bird banding expeditions when I was a teenager, and eventually wormed my way into a career in wildlife biology.
+
+While I immensely enjoyed capturing animals and chasing them through the wilds of North America during 10+ years of fieldwork, eventually I found myself more and more engrossed in the data. These days I get more excited about mapping individual movement tracks or filtering a large eBird database than I do about the prospect of going out in 15 degree weather to set some sort of trap. I suppose that is the natural way of things in this field. But I love asking hard questions, solving big problems, and making use of technological and statistical advances to address large and complex puzzles in ecology, particularly things that we just haven't been able to do in the past. 
+
+Outside of work, I can usually be found (or more likely, not found) hiking, skiing, biking, trail running, or doing anything else outdoors. I enjoy camping and quiet time in nature, and occasionally dabble in wildlife photography.
+
+### My current role:
+
+Currently, I am a PhD student at Utah State University where I am using eBird data (and likely other datasets) to investigate questions related to scale-of-effect in ecology. We know that animals respond to different landscape characteristics when choosing or selecting habitats, but the spatial scale at which we measure a landscape characteristic matters. Effects of important landscape characteristics tend to be stronger at particular spatial scales. For example, a species may respond to human disturbance at large spatial scales, tending to avoid areas from where it can hear human activity, but it may respond to forest cover at small scales, while it looks for the right microclimate in which to build a nest.
+
+The links between how we measure a landscape, what a species needs, and how we can best manipulate landscapes to produce desired management outcomes are not often clear. It is my goal to shed some light on the "problem" of scale and better understand how wildlife species perceive and integrate landscape information. I am excited to have my first opportunity to work with a large citizen science database, and to learn how we can use semi-structured data to advance wildlife science. eBird contains billions of observations from more than 250 countries and territories around the globe, allowing us to study patterns across regions and decades, at scales that traditional research studies cannot match.
+
+### Research Interests
+
+Quantitative Ecology, Population Dynamics, Spatial Ecology, Movement Ecology, Non-invasive Wildlife Monitoring, Carnivore Ecology, Avian Ecology, Citizen Science Data
+
+
+
+
+```{r}
+#| eval: false
+#| include: false
+#library(magick)
+
+in_dir  <- "C:/Users/amber/Desktop/ASwicegood.github.io/images-original"
+out_dir <- "C:/Users/amber/Desktop/ASwicegood.github.io/images"
+
+for (f in list.files(in_dir, pattern = "\\.(jpg|jpeg|png)$", ignore.case = TRUE, full.names = TRUE)) {
+  img <- image_read(f)
+  img <- image_orient(img)                 # keep photos upright
+  img <- image_resize(img, "2000x2000>")   # limit longest side to 2000 px
+  img <- image_strip(img)                  # remove metadata, including GPS
+  image_write(img, file.path(out_dir, tolower(gsub(" ", "-", basename(f)))),
+              format = "jpeg", quality = 80)
+}
+
+
+```
+
+
+
+
+
 
 

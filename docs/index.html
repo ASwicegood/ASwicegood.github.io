@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Amber Swicegood</title>
+<title>Quantified Wild</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -42,6 +42,9 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="site_libs/bootstrap/bootstrap-6b423f165eeea3787de40cb4f8e821c3.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -80,11 +83,6 @@ ul.task-list li input[type="checkbox"] {
   <header id="quarto-header" class="headroom fixed-top">
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
-      <div class="navbar-brand-container mx-auto">
-    <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">Amber Swicegood</span>
-    </a>
-  </div>
             <div id="quarto-search" class="" title="Search"></div>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
@@ -133,19 +131,37 @@ ul.task-list li input[type="checkbox"] {
     <div class="entity-contents">
       <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Amber Swicegood</h1>
+<h1 class="title">Quantified Wild</h1>
 </div>
 <div class="quarto-title-meta">
   </div>
 </header> 
       <div class="about-contents"><main class="content" id="quarto-document-content">
-<p>I am a quantitative wildlife ecologist who integrates large datasets and diverse data types to understand the needs of wildlife populations in a changing world. As our impact on the natural world grows, so should our view of ecological relationships. My research broadly focuses on wildlife-habitat relationships, animal space use, population dynamics modeling, and spatial scaling. I also work with other professionals to design field data collection and analysis approaches that address pressing questions or problems in ecology and wildlife conservation.</p>
+<div class="tagline">
+<p>Data-driven answers for wildlife research and management</p>
+</div>
+<div class="columns">
+<div class="column" style="width:50%;">
+<p>I am a quantitative wildlife ecologist who integrates large datasets and diverse data types to understand the needs of wildlife populations in a changing world. As our impact on the natural world grows, so should our view of ecological relationships and processes. My research broadly focuses on wildlife-habitat relationships, animal space use, population dynamics modeling, and spatial scaling. I also work with other professionals to design field data collection and analysis approaches that address pressing questions or problems in ecology and wildlife conservation.</p>
+<p>Field data is often messy and challenging to work with. Our ability to collect and store large amounts of data has increased exponentially in recent years, and advances in computing power allow us to effectively utilize complex statistical models. People often come to me because they don’t know how to design a study to answer a particular question, or they have a dataset and aren’t sure what they can do with it. I enjoy turning such messy data into answers about wildlife populations and conservation problems. You can find <a href="./workwithme.html">examples of my work</a> on my Work With Me page.</p>
+</div><div class="column" style="width:2%;">
+</div><div class="column" style="width:48%;">
+<div class="photo-grid">
+<p><a href="images/butterfly.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="images/butterfly.jpg" class="img-fluid" alt="butterfly"></a></p>
+<p><a href="images/ptarmigan.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-2"><img src="images/ptarmigan.jpg" class="img-fluid" alt="ptarmigan"></a></p>
+<p><a href="images/chickadee.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-3"><img src="images/chickadee.jpg" class="img-fluid" alt="chickadee"></a></p>
+<p><a href="images/cute-foxes.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-4"><img src="images/cute-foxes.jpg" class="img-fluid" alt="swift fox"></a></p>
+<p><a href="images/pronghorn.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-5"><img src="images/pronghorn.jpg" class="img-fluid" alt="pronghorn"></a></p>
+<p><a href="images/sharptail.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-6"><img src="images/sharptail.jpg" class="img-fluid" alt="sharptail"></a></p>
+<p><a href="images/puffin.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-7"><img src="images/puffin.jpg" class="img-fluid" alt="puffin"></a></p>
+<p><a href="images/frog.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-8"><img src="images/frog.jpg" class="img-fluid" alt="frog"></a></p>
+</div>
+</div>
+</div>
 
 
 </main></div>
     </div>
-    <img src="images/beaver-trapping.jpg" class="about-image
-  rounded " style="width: 17em;">
   </div>
 </div>
  <!-- /main -->
@@ -543,6 +559,38 @@ ul.task-list li input[type="checkbox"] {
   });
   </script>
 </div> <!-- /content -->
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 

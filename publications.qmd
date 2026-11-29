@@ -4,7 +4,31 @@ about:
   template: solana
 ---
 
+### Research Articles:
 
+**Swicegood, A.E.** & L.B. McNew. 2026. Breeding-season flocking dynamics of thick-billed longspurs (*Rhynchophanes mccownii*) evidenced by count data. *Prairie Naturalist 58: N1-N8.*
+
+Ellis, K.S., M.J. Anteau, L.D. Igl, G.J. MacDonald, N.D. Niemuth, A.T. Pearse, ... **A.E. Swicegood,** ... & M. Winter. 2026. Phenological flexibility in nesting grassland birds over a half century informs timing of management. *Global Change Biology 32(10): e71128.*
+[DOI](https://doi.org/10.1111/gcb.71128){target="_blank"}
+
+**Swicegood, A.E.**, K.S. Ellison, M. Sather, S.G. Somershoe, & L.B McNew. 2023. Detecting ecological traps in human‐altered landscapes: A case study of the thick‐billed longspur nesting in croplands. *Ecology and Evolution 13(4): e9993.* [DOI](https://doi.org/10.1002/ece3.9993){target="blank"}
+
+
+### Technical Reports:
+
+**Swicegood, A.E.** 2023. Management Recommendations for Thick-billed Longspur. (*Rhynchophanes mccownii*) in Montana. Technical Report. *Montana Fish, Wildlife & Parks.*
+
+**Swicegood, A.E.** & J.N. Pauli. 2023. Quantifying recruitment for American martens (*Martes americana*) within a recovery network. Technical Report. *University of Wisconsin-Madison.*
+
+
+### Thesis: 
+
+**Swicegood, A.E.** 2022. Fatal attraction for an imperiled songbird: Is cropland in the northern Great Plains an ecological trap for breeding thick-billed longspur? M.Sc. Thesis. *Montana State University.*
+
+
+::: {.banner-strip}
+![](images/red-aspen.jpg){fig-alt="aspen"}
+:::
 
 
 

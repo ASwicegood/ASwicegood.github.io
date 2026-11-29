@@ -5,8 +5,9 @@ project:
   - CNAME
 
 website:
-  title: "Amber Swicegood"
+  title: "Quantified Wild"
   navbar:
+    title: false
     left:
       - href: index.qmd
         text: Home
